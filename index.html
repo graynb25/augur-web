@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Augur - DPS meter and boss attack warnings for Aion 2</title>
-<meta name="description" content="Augur is a compact, transparent DPS meter and boss attack warning overlay for Aion 2, built on passive local capture. Private by design: no account, no ads, no telemetry.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<title>augur - DPS meter and boss attack warnings for Aion 2</title>
+<meta name="description" content="A compact, transparent DPS meter and boss attack warning overlay for Aion 2 from augur, built on passive local capture. Private by design: no account, no ads, no telemetry.">
+<link rel="icon" href="assets/augur-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,9 +13,9 @@
 
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="wordmark" href="#top" aria-label="Augur home">
-      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 2.5 21 12l-9 9.5L3 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12h7M12 8.5v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      <span>Augur</span>
+    <a class="wordmark" href="#top" aria-label="augur home">
+      <img class="wordmark-mark" src="assets/augur-mark.svg" width="28" height="28" alt="">
+      <span>augur</span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
@@ -35,21 +35,21 @@
   <section class="hero wrap" id="top" aria-labelledby="hero-title">
     <div class="hero-copy">
       <h1 id="hero-title">Damage and warnings, without the clutter</h1>
-      <p class="lede">Augur is a DPS meter and boss attack warning overlay for Aion&nbsp;2. It captures the fight passively on your PC and keeps the readout transparent, compact and local.</p>
+      <p class="lede">augur is a DPS meter and boss attack warning overlay for Aion&nbsp;2. It captures the fight passively on your PC and keeps the readout transparent, compact and local.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
         <a class="btn btn-ghost" href="#how">See how it works</a>
       </div>
-      <p class="hero-note">First public build v0.3.0 is in preparation. No public build is available yet, so there is nothing to download from this page.</p>
+      <p class="hero-note">First public build <span class="readout">v0.3.0</span> is in preparation. No public build is available yet, so there is nothing to download from this page.</p>
     </div>
 
     <figure class="hero-scene">
-      <div class="scene" role="img" aria-label="Augur prototype HUD over a dark cave scene: incoming attack warnings above a combat meter showing boss health, stagger and party DPS from synthetic fixture data">
+      <div class="scene" role="img" aria-label="augur prototype HUD over a dark cave scene: incoming attack warnings above a combat meter showing boss health, stagger and party DPS from synthetic fixture data">
         <svg class="scene-art" viewBox="0 0 640 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-          <path d="M0 340 L90 292 L170 330 L260 278 L360 318 L450 284 L540 326 L640 296 L640 460 L0 460 Z" fill="#141816"/>
-          <path d="M0 392 L120 352 L230 388 L340 346 L470 386 L560 360 L640 388 L640 460 L0 460 Z" fill="#0b0d0c"/>
-          <path d="M0 0 L640 0 L640 120 L520 88 L380 118 L240 84 L110 112 L0 92 Z" fill="#101312"/>
-          <g fill="#c99a3f" opacity="0.55">
+          <path d="M0 340 L90 292 L170 330 L260 278 L360 318 L450 284 L540 326 L640 296 L640 460 L0 460 Z" style="fill:var(--augur-raised)"/>
+          <path d="M0 392 L120 352 L230 388 L340 346 L470 386 L560 360 L640 388 L640 460 L0 460 Z" style="fill:var(--augur-surface)"/>
+          <path d="M0 0 L640 0 L640 120 L520 88 L380 118 L240 84 L110 112 L0 92 Z" style="fill:var(--augur-raised)"/>
+          <g style="fill:var(--augur-faint)" opacity="0.55">
             <circle cx="96" cy="408" r="2.5"/><circle cx="210" cy="424" r="2"/><circle cx="402" cy="414" r="2.5"/>
             <circle cx="516" cy="428" r="2"/><circle cx="306" cy="432" r="1.8"/><circle cx="578" cy="404" r="1.8"/>
           </g>
@@ -63,7 +63,7 @@
 
   <section class="section wrap" id="features" aria-labelledby="features-title">
     <h2 id="features-title">A compact raid instrument</h2>
-    <p class="section-lede">Everything Augur shows is built for one glance during a pull, then out of the way.</p>
+    <p class="section-lede">Everything augur shows is built for one glance during a pull, then out of the way.</p>
     <div class="feature-grid">
       <article class="feature">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 18V9M10 18V5M16 18v-8M21 18H3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
@@ -71,7 +71,7 @@
         <p>Party rows with damage dealt, DPS, share bars and class icons, plus boss health, stagger and pull timers in one small plate.</p>
       </article>
       <article class="feature">
-        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 20 12l-8 9-8-9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 12h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 4 21 19H3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 10v4M12 16.8v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
         <h3>Boss attack warnings</h3>
         <p>Incoming attack cards with countdowns before big boss skills land. When a skill name is not verified, the card says so plainly instead of guessing.</p>
       </article>
@@ -115,7 +115,7 @@
         <figcaption><strong>Ended pulls freeze.</strong> A wipe or a clear holds the final totals until a fresh pull starts.</figcaption>
       </figure>
       <figure class="screen">
-        <div class="screen-stage"><img src="assets/hud-idle.png" width="368" height="167" alt="Prototype idle HUD: Augur wordmark, player class icon and name from fixture data, ping, FPS, CPU and RAM readouts"></div>
+        <div class="screen-stage"><img src="assets/hud-idle.png" width="368" height="167" alt="Prototype idle HUD: augur wordmark, player class icon and name from fixture data, ping, FPS, CPU and RAM readouts"></div>
         <figcaption><strong>Idle compact card.</strong> Out of combat the plate shrinks to identity and performance at a glance.</figcaption>
       </figure>
     </div>
@@ -126,7 +126,7 @@
     <ol class="steps">
       <li>
         <h3>A passive helper watches local traffic</h3>
-        <p>On Windows, a small capture helper reads the game traffic already passing through your machine. Reading packets is all it does: Augur never injects into the game or modifies the client.</p>
+        <p>On Windows, a small capture helper reads the game traffic already passing through your machine. Reading packets is all it does: augur never injects into the game or modifies the client.</p>
       </li>
       <li>
         <h3>The overlay renders the fight</h3>
@@ -145,7 +145,7 @@
     <div class="scope-grid">
       <article class="scope-card">
         <h3>Built for PvE</h3>
-        <p>Augur focuses on dungeon and raid encounters: boss meters, attack warnings and raid helpers. PvP features are not planned.</p>
+        <p>The focus is dungeon and raid encounters: boss meters, attack warnings and raid helpers from augur. PvP features are not planned.</p>
         <p>Combat records and replay are a planned direction, kept per character and never mixed between characters. They are not available in the prototype shown here.</p>
       </article>
       <article class="scope-card">
@@ -169,11 +169,11 @@
       </details>
       <details>
         <summary>Is capture passive?</summary>
-        <p>Yes. Augur reads local game traffic passively. It does not inject code into the game and does not modify the game client.</p>
+        <p>Yes. augur reads local game traffic passively. It does not inject code into the game and does not modify the game client.</p>
       </details>
       <details>
         <summary>Does it work for PvP?</summary>
-        <p>Augur is a PvE dungeon and raid meter. PvP features are not planned.</p>
+        <p>It is a PvE dungeon and raid meter from augur. PvP features are not planned.</p>
       </details>
       <details>
         <summary>What data leaves my PC?</summary>
@@ -190,7 +190,7 @@
 <footer class="site-footer">
   <div class="wrap footer-in">
     <div>
-      <p class="footer-word">Augur</p>
+      <p class="footer-word"><img class="wordmark-mark" src="assets/augur-mark.svg" width="24" height="24" alt="">augur</p>
       <p class="footer-note">An independent fan project for Aion&nbsp;2 players. It is not affiliated with the game publisher, and it is provided without warranty. Use it at your own judgment and follow the rules of whatever you play.</p>
     </div>
     <nav aria-label="Footer">

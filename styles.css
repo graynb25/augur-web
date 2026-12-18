@@ -1,28 +1,15 @@
-﻿/* Hallmark stamp: shape=instrument-site, theme=accepted-augur-identity (dark compact raid instrument, amber accent), genre=atmospheric product page, signature=real HUD captures over a drawn cave backdrop, critique=hero must show headline, one sentence, primary action and the real HUD at 1280x800 */
-/* waived: tracked-caps eyebrow labels (none used); remote fonts (brief forbids them, system stack chosen deliberately); 732-word page, standard nav/hero pair and the equal feature grid are brief-mandated content, not decoration; no disabled controls exist on this static page */
+﻿/* Hallmark stamp: shape=instrument-site, theme=official-augur-brand-kit (BRAND.md v1: dark surface, bone ink, one teal signal in the mark), genre=atmospheric product page, signature=real HUD captures over a drawn cave backdrop, critique=hero must show headline, one sentence, primary action and the real HUD at 1280x800 */
+/* waived: tracked-caps eyebrow labels (none used); remote fonts (brief forbids them, BRAND.md system fallbacks chosen deliberately); 738-word page, standard nav shape, hero lede length, stock second hero action and the equal feature grid are brief-mandated content, not decoration; no disabled controls exist on this static page */
 :root {
-  --bg: #0c0e0d;
-  --bg-soft: #101312;
-  --panel: #151817;
-  --panel-2: #1a1e1c;
-  --line: rgba(236, 231, 219, 0.10);
-  --text: #ece7db;
-  --muted: #b3ae9f;
-  --faint: #8b877a;
-  --gold: #e0aa3e;
-  --gold-strong: #c98f27;
-  --gold-ink: #1c1405;
-  --danger: #e58a76;
-  --gold-hover: #f0c068;
-  --header-bg: rgba(12, 14, 13, 0.92);
-  --line-strong: rgba(236, 231, 219, 0.28);
-  --stage-1: #141716;
-  --stage-2: #0e1110;
-  --stage-3: #0a0c0b;
-  --shadow-hud: var(--shadow-hud);
-  --shadow-alert: var(--shadow-alert);
-  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-  --mono: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace;
+  --augur-surface: #141518;
+  --augur-raised: #1c1e23;
+  --augur-ink: #f2efe6;
+  --augur-faint: #a8abb3;
+  --augur-line: #2b2e36;
+  --augur-signal: #5eead4;
+  --augur-ink-on-signal: #0e1513;
+  --augur-font-ui: "Inter", "General Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --augur-font-data: "JetBrains Mono", "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
   --radius: 12px;
   --wrap: 1180px;
 }
@@ -34,17 +21,17 @@ html {
 
 body {
   margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: var(--font);
+  background: var(--augur-surface);
+  color: var(--augur-ink);
+  font-family: var(--augur-font-ui);
   font-size: 16px;
   line-height: 1.55;
   overflow-x: clip;
 }
 
 ::selection {
-  background: var(--gold);
-  color: var(--gold-ink);
+  background: var(--augur-ink);
+  color: var(--augur-surface);
 }
 
 .wrap {
@@ -59,8 +46,8 @@ body {
   z-index: 40;
   padding: 8px 16px;
   border-radius: 8px;
-  background: var(--gold);
-  color: var(--gold-ink);
+  background: var(--augur-ink);
+  color: var(--augur-surface);
   font-weight: 600;
   text-decoration: none;
   transition: top 160ms ease-out;
@@ -71,17 +58,25 @@ body {
 }
 
 a {
-  color: var(--gold);
+  color: var(--augur-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--augur-line);
+  text-underline-offset: 3px;
 }
 
 a:hover {
-  color: var(--gold-hover);
+  text-decoration-color: var(--augur-signal);
 }
 
 :focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--augur-signal);
   outline-offset: 3px;
   border-radius: 4px;
+}
+
+.readout {
+  font-family: var(--augur-font-data);
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 /* Header */
@@ -89,8 +84,8 @@ a:hover {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: var(--header-bg);
-  border-bottom: 1px solid var(--line);
+  background: var(--augur-surface);
+  border-bottom: 1px solid var(--augur-line);
 }
 
 .header-in {
@@ -104,15 +99,16 @@ a:hover {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--text);
+  color: var(--augur-ink);
   font-size: 19px;
   font-weight: 600;
   letter-spacing: 0.01em;
   text-decoration: none;
 }
 
-.wordmark svg {
-  color: var(--gold);
+.wordmark-mark {
+  display: block;
+  flex: none;
 }
 
 .site-nav {
@@ -123,36 +119,37 @@ a:hover {
 }
 
 .site-nav a {
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 14.5px;
   text-decoration: none;
 }
 
 .site-nav a:hover {
-  color: var(--text);
+  color: var(--augur-ink);
 }
 
 .site-nav .nav-cta {
   padding: 8px 16px;
+  border: 1px solid var(--augur-line);
   border-radius: 8px;
-  background: var(--gold);
-  color: var(--gold-ink);
+  background: var(--augur-raised);
+  color: var(--augur-ink);
   font-weight: 600;
 }
 
 .site-nav .nav-cta:hover {
-  background: var(--gold-hover);
-  color: var(--gold-ink);
+  border-color: var(--augur-faint);
+  color: var(--augur-ink);
 }
 
 .nav-toggle {
   display: none;
   margin-left: auto;
   padding: 8px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: 8px;
-  background: var(--panel);
-  color: var(--text);
+  background: var(--augur-raised);
+  color: var(--augur-ink);
   cursor: pointer;
 }
 
@@ -180,7 +177,7 @@ a:hover {
 .lede {
   margin: 20px 0 0;
   max-width: 34em;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 18px;
 }
 
@@ -202,19 +199,21 @@ a:hover {
 }
 
 .btn-primary {
-  background: var(--gold);
-  color: var(--gold-ink);
+  border: 1px solid var(--augur-ink);
+  background: var(--augur-ink);
+  color: var(--augur-surface);
 }
 
 .btn-primary:hover {
-  background: var(--gold-hover);
-  color: var(--gold-ink);
+  border-color: var(--augur-ink);
+  background: var(--augur-raised);
+  color: var(--augur-ink);
 }
 
 .btn-ghost {
-  border: 1px solid var(--line);
-  color: var(--text);
-  background: var(--panel);
+  border: 1px solid var(--augur-line);
+  color: var(--augur-ink);
+  background: transparent;
 }
 
 .btn:active {
@@ -222,14 +221,14 @@ a:hover {
 }
 
 .btn-ghost:hover {
-  border-color: var(--line-strong);
-  color: var(--text);
+  border-color: var(--augur-faint);
+  color: var(--augur-ink);
 }
 
 .hero-note {
   margin: 16px 0 0;
   max-width: 36em;
-  color: var(--faint);
+  color: var(--augur-faint);
   font-size: 14.5px;
 }
 
@@ -240,10 +239,10 @@ a:hover {
 
 .scene {
   position: relative;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--bg-soft);
+  background: var(--augur-surface);
   aspect-ratio: 640 / 460;
 }
 
@@ -260,7 +259,6 @@ a:hover {
   bottom: 9%;
   width: 58%;
   height: auto;
-  filter: drop-shadow(0 18px 28px var(--shadow-hud));
 }
 
 .scene-alerts {
@@ -269,12 +267,11 @@ a:hover {
   top: 8%;
   width: 44%;
   height: auto;
-  filter: drop-shadow(0 12px 20px var(--shadow-alert));
 }
 
 .hero-scene figcaption {
   margin-top: 8px;
-  color: var(--faint);
+  color: var(--augur-faint);
   font-size: 13.5px;
 }
 
@@ -282,7 +279,7 @@ a:hover {
 .section {
   padding-top: 40px;
   padding-bottom: 40px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--augur-line);
 }
 
 .section h2 {
@@ -296,7 +293,7 @@ a:hover {
 .section-lede {
   margin: 8px 0 0;
   max-width: 40em;
-  color: var(--muted);
+  color: var(--augur-faint);
 }
 
 /* Features */
@@ -309,13 +306,13 @@ a:hover {
 
 .feature {
   padding: 24px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: var(--radius);
-  background: var(--panel);
+  background: var(--augur-raised);
 }
 
 .feature svg {
-  color: var(--gold);
+  color: var(--augur-faint);
 }
 
 .feature h3 {
@@ -326,7 +323,7 @@ a:hover {
 
 .feature p {
   margin: 8px 0 0;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15px;
 }
 
@@ -340,9 +337,9 @@ a:hover {
 
 .screen {
   margin: 0;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: var(--radius);
-  background: var(--bg-soft);
+  background: var(--augur-surface);
   overflow: hidden;
 }
 
@@ -352,8 +349,7 @@ a:hover {
   justify-content: center;
   min-height: 220px;
   padding: 28px 24px;
-  background:
-    linear-gradient(180deg, var(--stage-1) 0%, var(--stage-2) 55%, var(--stage-3) 100%);
+  background: var(--augur-raised);
 }
 
 .screen-stage img {
@@ -363,13 +359,13 @@ a:hover {
 
 .screen figcaption {
   padding: 16px 20px;
-  border-top: 1px solid var(--line);
-  color: var(--muted);
+  border-top: 1px solid var(--augur-line);
+  color: var(--augur-faint);
   font-size: 15px;
 }
 
 .screen figcaption strong {
-  color: var(--text);
+  color: var(--augur-ink);
   font-weight: 620;
 }
 
@@ -386,9 +382,9 @@ a:hover {
 
 .steps li {
   padding: 24px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: var(--radius);
-  background: var(--panel);
+  background: var(--augur-raised);
 }
 
 .steps li::before {
@@ -400,11 +396,11 @@ a:hover {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  border: 1px solid var(--gold-strong);
-  color: var(--gold);
-  font-family: var(--mono);
+  border: 1px solid var(--augur-line);
+  color: var(--augur-ink);
+  font-family: var(--augur-font-data);
   font-size: 13px;
-  font-variant-numeric: tabular-nums;
+  font-variant-numeric: tabular-nums lining-nums;
 }
 
 .steps h3 {
@@ -415,17 +411,17 @@ a:hover {
 
 .steps p {
   margin: 8px 0 0;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15px;
 }
 
 .aside-note {
   margin: 24px 0 0;
   padding: 16px 20px;
-  border: 1px solid var(--line);
-    border-radius: 8px;
-  background: var(--panel);
-  color: var(--muted);
+  border: 1px solid var(--augur-line);
+  border-radius: 8px;
+  background: var(--augur-raised);
+  color: var(--augur-faint);
   font-size: 15px;
 }
 
@@ -438,11 +434,11 @@ a:hover {
 }
 
 .scope-card {
-  color: var(--text);
+  color: var(--augur-ink);
   padding: 24px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--augur-line);
   border-radius: var(--radius);
-  background: var(--panel);
+  background: var(--augur-raised);
 }
 
 .scope-card h3 {
@@ -453,14 +449,14 @@ a:hover {
 
 .scope-card p {
   margin: 8px 0 0;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15.5px;
 }
 
 .scope-card ul {
   margin: 8px 0 0;
   padding-left: 20px;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15.5px;
 }
 
@@ -471,11 +467,11 @@ a:hover {
 /* FAQ */
 .faq-list {
   margin-top: 28px;
-  border-top: 1px solid var(--line);
+  border-top: 1px solid var(--augur-line);
 }
 
 .faq-list details {
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid var(--augur-line);
 }
 
 .faq-list summary {
@@ -493,8 +489,8 @@ a:hover {
 .faq-list summary::after {
   content: "+";
   float: right;
-  color: var(--gold);
-  font-family: var(--mono);
+  color: var(--augur-faint);
+  font-family: var(--augur-font-data);
   font-weight: 400;
 }
 
@@ -505,16 +501,16 @@ a:hover {
 .faq-list details p {
   margin: 0 0 16px;
   max-width: 44em;
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15.5px;
 }
 
 /* Footer */
 .site-footer {
-  color: var(--text);
+  color: var(--augur-ink);
   margin-top: 24px;
-  border-top: 1px solid var(--line);
-  background: var(--bg-soft);
+  border-top: 1px solid var(--augur-line);
+  background: var(--augur-surface);
 }
 
 .footer-in {
@@ -526,6 +522,9 @@ a:hover {
 }
 
 .footer-word {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
   font-size: 18px;
   font-weight: 650;
@@ -534,7 +533,7 @@ a:hover {
 .footer-note {
   margin: 8px 0 0;
   max-width: 36em;
-  color: var(--faint);
+  color: var(--augur-faint);
   font-size: 14.5px;
 }
 
@@ -546,13 +545,13 @@ a:hover {
 }
 
 .site-footer nav a {
-  color: var(--muted);
+  color: var(--augur-faint);
   font-size: 15px;
   text-decoration: none;
 }
 
 .site-footer nav a:hover {
-  color: var(--text);
+  color: var(--augur-ink);
 }
 
 /* Responsive */
@@ -588,8 +587,8 @@ a:hover {
     align-items: stretch;
     gap: 0;
     padding: 12px 20px 16px;
-    background: var(--bg-soft);
-    border-bottom: 1px solid var(--line);
+    background: var(--augur-surface);
+    border-bottom: 1px solid var(--augur-line);
   }
 
   .site-nav.open {
