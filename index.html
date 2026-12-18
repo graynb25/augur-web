@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Augur - DPS meter and boss attack warnings for Aion 2</title>
+<meta name="description" content="Augur is a compact, transparent DPS meter and boss attack warning overlay for Aion 2, built on passive local capture. Private by design: no account, no ads, no telemetry.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="wordmark" href="#top" aria-label="Augur home">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 2.5 21 12l-9 9.5L3 12Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12h7M12 8.5v7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <span>Augur</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Sections">
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#how">How it works</a>
+      <a href="#scope">Scope and privacy</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap" id="top" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <h1 id="hero-title">Damage and warnings, without the clutter</h1>
+      <p class="lede">Augur is a DPS meter and boss attack warning overlay for Aion&nbsp;2. It captures the fight passively on your PC and keeps the readout transparent, compact and local.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="hero-note">First public build v0.3.0 is in preparation. No public build is available yet, so there is nothing to download from this page.</p>
+    </div>
+
+    <figure class="hero-scene">
+      <div class="scene" role="img" aria-label="Augur prototype HUD over a dark cave scene: incoming attack warnings above a combat meter showing boss health, stagger and party DPS from synthetic fixture data">
+        <svg class="scene-art" viewBox="0 0 640 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <path d="M0 340 L90 292 L170 330 L260 278 L360 318 L450 284 L540 326 L640 296 L640 460 L0 460 Z" fill="#141816"/>
+          <path d="M0 392 L120 352 L230 388 L340 346 L470 386 L560 360 L640 388 L640 460 L0 460 Z" fill="#0b0d0c"/>
+          <path d="M0 0 L640 0 L640 120 L520 88 L380 118 L240 84 L110 112 L0 92 Z" fill="#101312"/>
+          <g fill="#c99a3f" opacity="0.55">
+            <circle cx="96" cy="408" r="2.5"/><circle cx="210" cy="424" r="2"/><circle cx="402" cy="414" r="2.5"/>
+            <circle cx="516" cy="428" r="2"/><circle cx="306" cy="432" r="1.8"/><circle cx="578" cy="404" r="1.8"/>
+          </g>
+        </svg>
+        <img class="scene-alerts" src="assets/hud-alerts.png" width="430" height="148" alt="" aria-hidden="true">
+        <img class="scene-hud" src="assets/hud-combat.png" width="528" height="335" alt="">
+      </div>
+      <figcaption>Prototype HUD with synthetic fixture data, shown over a drawn cave backdrop. The first public build may differ.</figcaption>
+    </figure>
+  </section>
+
+  <section class="section wrap" id="features" aria-labelledby="features-title">
+    <h2 id="features-title">A compact raid instrument</h2>
+    <p class="section-lede">Everything Augur shows is built for one glance during a pull, then out of the way.</p>
+    <div class="feature-grid">
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 18V9M10 18V5M16 18v-8M21 18H3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>Damage, DPS and share</h3>
+        <p>Party rows with damage dealt, DPS, share bars and class icons, plus boss health, stagger and pull timers in one small plate.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3 20 12l-8 9-8-9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.5 12h7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>Boss attack warnings</h3>
+        <p>Incoming attack cards with countdowns before big boss skills land. When a skill name is not verified, the card says so plainly instead of guessing.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Boss target and hidden cube</h3>
+        <p>A boss target card for who is being targeted, and a true-age timer for the hidden cube so spawn timing stays honest.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 4h14v16H5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M5 9.5h14M9.5 9.5V20M14.5 9.5V20" stroke="currentColor" stroke-width="1.7"/></svg>
+        <h3>Raid helpers where wired</h3>
+        <p>Bingo and stagger helpers appear where the underlying game signals are wired up, and stay absent where they are not.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3.5" y="5" width="17" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 9v3M12 14.8v.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <h3>Transparent and movable</h3>
+        <p>The overlay is click-through while locked so it never blocks your clicks, and drags freely while unlocked. Position persists between sessions.</p>
+      </article>
+      <article class="feature">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3.5 5 6v5c0 4.5 3 7.8 7 9.5 4-1.7 7-5 7-9.5V6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m9 11.5 2 2 4-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Passive and private</h3>
+        <p>Capture is local and passive only: no injection and no client modification. Settings stay on your machine, and there is no telemetry.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="screens" aria-labelledby="screens-title">
+    <h2 id="screens-title">Screens from the prototype</h2>
+    <p class="section-lede">Real prototype captures at HUD size, using synthetic fixture data only. No live players, no personal screenshots.</p>
+    <div class="screen-grid">
+      <figure class="screen">
+        <div class="screen-stage"><img src="assets/hud-combat.png" width="528" height="335" alt="Prototype combat HUD: Fixture Boss health and stagger bars above Party DPS rows with damage, DPS and share percentages"></div>
+        <figcaption><strong>Combat plate.</strong> Boss health, stagger, party damage, DPS and share in one compact card.</figcaption>
+      </figure>
+      <figure class="screen">
+        <div class="screen-stage"><img src="assets/hud-alerts.png" width="430" height="148" alt="Two prototype warning cards: an unverified skill shown as Incoming attack, and a named Wave of Fury warning, each with a countdown"></div>
+        <figcaption><strong>Attack warnings.</strong> Named skills show their name. Unverified ones read as a plain incoming attack.</figcaption>
+      </figure>
+      <figure class="screen">
+        <div class="screen-stage"><img src="assets/hud-ended.png" width="528" height="309" alt="Prototype ended HUD after a wipe: boss back at full health, frozen totals and DPS retained with a Wipe outcome label"></div>
+        <figcaption><strong>Ended pulls freeze.</strong> A wipe or a clear holds the final totals until a fresh pull starts.</figcaption>
+      </figure>
+      <figure class="screen">
+        <div class="screen-stage"><img src="assets/hud-idle.png" width="368" height="167" alt="Prototype idle HUD: Augur wordmark, player class icon and name from fixture data, ping, FPS, CPU and RAM readouts"></div>
+        <figcaption><strong>Idle compact card.</strong> Out of combat the plate shrinks to identity and performance at a glance.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section wrap" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">From passive capture to plate</h2>
+    <ol class="steps">
+      <li>
+        <h3>A passive helper watches local traffic</h3>
+        <p>On Windows, a small capture helper reads the game traffic already passing through your machine. Reading packets is all it does: Augur never injects into the game or modifies the client.</p>
+      </li>
+      <li>
+        <h3>The overlay renders the fight</h3>
+        <p>The meter turns those signals into the plates you see above: party damage and DPS, boss health and stagger, target information and attack warnings with countdowns.</p>
+      </li>
+      <li>
+        <h3>You place it, lock it, play</h3>
+        <p>Drag the plate where you want it while unlocked, lock it to make it click-through, and forget it until the next pull. Settings are stored locally.</p>
+      </li>
+    </ol>
+    <p class="aside-note">Public installer and updater are in preparation with the first v0.3.0 build. Follow the <a href="https://github.com/graynb25/augur-releases/releases">release channel</a> for the announcement.</p>
+  </section>
+
+  <section class="section wrap" id="scope" aria-labelledby="scope-title">
+    <h2 id="scope-title">Scope and privacy</h2>
+    <div class="scope-grid">
+      <article class="scope-card">
+        <h3>Built for PvE</h3>
+        <p>Augur focuses on dungeon and raid encounters: boss meters, attack warnings and raid helpers. PvP features are not planned.</p>
+        <p>Combat records and replay are a planned direction, kept per character and never mixed between characters. They are not available in the prototype shown here.</p>
+      </article>
+      <article class="scope-card">
+        <h3>Private by design</h3>
+        <ul>
+          <li>No account and no sign-in</li>
+          <li>No ads and no analytics on this site or in the app</li>
+          <li>No upload of player data; capture stays local</li>
+          <li>No telemetry from the overlay</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">FAQ</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Is a build available yet?</summary>
+        <p>No. The first public build, v0.3.0, is in preparation. Watch the <a href="https://github.com/graynb25/augur-releases/releases">release channel</a> for the announcement; there is no installer to download today.</p>
+      </details>
+      <details>
+        <summary>Is capture passive?</summary>
+        <p>Yes. Augur reads local game traffic passively. It does not inject code into the game and does not modify the game client.</p>
+      </details>
+      <details>
+        <summary>Does it work for PvP?</summary>
+        <p>Augur is a PvE dungeon and raid meter. PvP features are not planned.</p>
+      </details>
+      <details>
+        <summary>What data leaves my PC?</summary>
+        <p>None by design. Capture, settings and any future records stay local. There is no account, no analytics and no telemetry to send home.</p>
+      </details>
+      <details>
+        <summary>Where is the disclaimer?</summary>
+        <p>See the <a href="https://github.com/graynb25/augur-releases/blob/main/DISCLAIMER.md">disclaimer in the releases repository</a>. It covers the independent fan project status, passive capture and the absence of warranty.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div>
+      <p class="footer-word">Augur</p>
+      <p class="footer-note">An independent fan project for Aion&nbsp;2 players. It is not affiliated with the game publisher, and it is provided without warranty. Use it at your own judgment and follow the rules of whatever you play.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/graynb25/augur-releases">Releases repository</a>
+      <a href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+      <a href="https://github.com/graynb25/augur-releases/blob/main/DISCLAIMER.md">Disclaimer</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
