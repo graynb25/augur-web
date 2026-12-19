@@ -13,6 +13,9 @@ paths, so it can be served from any static host.
 
 The `.nojekyll` file at the root prevents Jekyll processing.
 
-Note: the first public build of augur (v0.3.0) is not published yet.
-This page intentionally links to the release channel in the
-augur-releases repository instead of offering a download.
+v0.3.0 is published on the release channel at
+https://github.com/graynb25/augur-releases/releases/tag/v0.3.0 . The page links
+directly to the installer, portable zip, SHA-256 checksums and release notes.
+Updates are checked in app only when the user enables Update alerts in
+Settings; the signed update manifest lives at
+https://github.com/graynb25/augur-releases/releases/latest/download/latest.json .

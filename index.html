@@ -26,7 +26,7 @@
       <a href="#how">How it works</a>
       <a href="#scope">Scope and privacy</a>
       <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+      <a class="nav-cta" href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_x64-setup.exe">Download v0.3.0</a>
     </nav>
   </div>
 </header>
@@ -37,14 +37,15 @@
       <h1 id="hero-title">Damage and warnings, without the clutter</h1>
       <p class="lede">augur is a DPS meter and boss attack warning overlay for Aion&nbsp;2. It captures the fight passively on your PC and keeps the readout transparent, compact and local.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+        <a class="btn btn-primary" href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_x64-setup.exe">Download v0.3.0 for Windows</a>
+        <a class="btn btn-ghost" href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_portable_x64.zip">Portable zip</a>
         <a class="btn btn-ghost" href="#how">See how it works</a>
       </div>
-      <p class="hero-note">First public build <span class="readout">v0.3.0</span> is in preparation. No public build is available yet, so there is nothing to download from this page.</p>
+      <p class="hero-note"><span class="readout">v0.3.0</span> is available for Windows 10 and 11 x64 as an installer or portable zip. Requires Npcap for passive local capture. The build is unsigned, so SmartScreen may warn. See the <a href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256 checksums</a> and <a href="https://github.com/graynb25/augur-releases/releases/tag/v0.3.0">release notes</a>.</p>
     </div>
 
     <figure class="hero-scene">
-      <div class="scene" role="img" aria-label="augur prototype HUD over a dark cave scene: incoming attack warnings above a combat meter showing boss health, stagger and party DPS from synthetic fixture data">
+      <div class="scene" role="img" aria-label="augur HUD over a dark cave scene: incoming attack warnings above a combat meter showing boss health, stagger and party DPS from synthetic fixture data">
         <svg class="scene-art" viewBox="0 0 640 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
           <path d="M0 340 L90 292 L170 330 L260 278 L360 318 L450 284 L540 326 L640 296 L640 460 L0 460 Z" style="fill:var(--augur-raised)"/>
           <path d="M0 392 L120 352 L230 388 L340 346 L470 386 L560 360 L640 388 L640 460 L0 460 Z" style="fill:var(--augur-surface)"/>
@@ -57,7 +58,7 @@
         <img class="scene-alerts" src="assets/hud-alerts.png" width="430" height="148" alt="" aria-hidden="true">
         <img class="scene-hud" src="assets/hud-combat.png" width="528" height="335" alt="">
       </div>
-      <figcaption>Prototype HUD with synthetic fixture data, shown over a drawn cave backdrop. The first public build may differ.</figcaption>
+      <figcaption>Augur HUD with synthetic fixture data, shown over a drawn cave backdrop.</figcaption>
     </figure>
   </section>
 
@@ -99,23 +100,23 @@
   </section>
 
   <section class="section wrap" id="screens" aria-labelledby="screens-title">
-    <h2 id="screens-title">Screens from the prototype</h2>
-    <p class="section-lede">Real prototype captures at HUD size, using synthetic fixture data only. No live players, no personal screenshots.</p>
+    <h2 id="screens-title">Screens from the HUD</h2>
+    <p class="section-lede">Real Augur HUD captures at HUD size, using synthetic fixture data only. No live players, no personal screenshots.</p>
     <div class="screen-grid">
       <figure class="screen">
-        <div class="screen-stage"><img src="assets/hud-combat.png" width="528" height="335" alt="Prototype combat HUD: Fixture Boss health and stagger bars above Party DPS rows with damage, DPS and share percentages"></div>
+        <div class="screen-stage"><img src="assets/hud-combat.png" width="528" height="335" alt="Augur combat HUD: Fixture Boss health and stagger bars above Party DPS rows with damage, DPS and share percentages"></div>
         <figcaption><strong>Combat plate.</strong> Boss health, stagger, party damage, DPS and share in one compact card.</figcaption>
       </figure>
       <figure class="screen">
-        <div class="screen-stage"><img src="assets/hud-alerts.png" width="430" height="148" alt="Two prototype warning cards: an unverified skill shown as Incoming attack, and a named Wave of Fury warning, each with a countdown"></div>
+        <div class="screen-stage"><img src="assets/hud-alerts.png" width="430" height="148" alt="Two Augur warning cards: an unverified skill shown as Incoming attack, and a named Wave of Fury warning, each with a countdown"></div>
         <figcaption><strong>Attack warnings.</strong> Named skills show their name. Unverified ones read as a plain incoming attack.</figcaption>
       </figure>
       <figure class="screen">
-        <div class="screen-stage"><img src="assets/hud-ended.png" width="528" height="309" alt="Prototype ended HUD after a wipe: boss back at full health, frozen totals and DPS retained with a Wipe outcome label"></div>
+        <div class="screen-stage"><img src="assets/hud-ended.png" width="528" height="309" alt="Augur ended HUD after a wipe: boss back at full health, frozen totals and DPS retained with a Wipe outcome label"></div>
         <figcaption><strong>Ended pulls freeze.</strong> A wipe or a clear holds the final totals until a fresh pull starts.</figcaption>
       </figure>
       <figure class="screen">
-        <div class="screen-stage"><img src="assets/hud-idle.png" width="368" height="167" alt="Prototype idle HUD: augur wordmark, player class icon and name from fixture data, ping, FPS, CPU and RAM readouts"></div>
+        <div class="screen-stage"><img src="assets/hud-idle.png" width="368" height="167" alt="Augur idle HUD: augur wordmark, player class icon and name from fixture data, ping, FPS, CPU and RAM readouts"></div>
         <figcaption><strong>Idle compact card.</strong> Out of combat the plate shrinks to identity and performance at a glance.</figcaption>
       </figure>
     </div>
@@ -137,7 +138,7 @@
         <p>Drag the plate where you want it while unlocked, lock it to make it click-through, and forget it until the next pull. Settings are stored locally.</p>
       </li>
     </ol>
-    <p class="aside-note">Public installer and updater are in preparation with the first v0.3.0 build. Follow the <a href="https://github.com/graynb25/augur-releases/releases">release channel</a> for the announcement.</p>
+    <p class="aside-note"><span class="readout">v0.3.0</span> is available as an installer and portable zip from the <a href="https://github.com/graynb25/augur-releases/releases/tag/v0.3.0">release page</a>. Updates are checked in app only when you enable Update alerts in Settings, and are verified with a signed manifest before install.</p>
   </section>
 
   <section class="section wrap" id="scope" aria-labelledby="scope-title">
@@ -146,7 +147,7 @@
       <article class="scope-card">
         <h3>Built for PvE</h3>
         <p>The focus is dungeon and raid encounters: boss meters, attack warnings and raid helpers from augur. PvP features are not planned.</p>
-        <p>Combat records and replay are a planned direction, kept per character and never mixed between characters. They are not available in the prototype shown here.</p>
+        <p>Combat records and replay are a planned direction, kept per character and never mixed between characters. They are not available in v0.3.0.</p>
       </article>
       <article class="scope-card">
         <h3>Private by design</h3>
@@ -164,8 +165,16 @@
     <h2 id="faq-title">FAQ</h2>
     <div class="faq-list">
       <details>
-        <summary>Is a build available yet?</summary>
-        <p>No. The first public build, v0.3.0, is in preparation. Watch the <a href="https://github.com/graynb25/augur-releases/releases">release channel</a> for the announcement; there is no installer to download today.</p>
+        <summary>Is a build available?</summary>
+        <p>Yes. <span class="readout">v0.3.0</span> is available for Windows 10 and 11 x64 from the <a href="https://github.com/graynb25/augur-releases/releases/tag/v0.3.0">release page</a> as an installer (<a href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_x64-setup.exe">Augur_0.3.0_x64-setup.exe</a>) or a <a href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_portable_x64.zip">portable zip</a>. Check the <a href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256 checksums</a> before running. The build is unsigned, so Windows SmartScreen may warn.</p>
+      </details>
+      <details>
+        <summary>What do I need to install it?</summary>
+        <p>Windows 10 or 11 x64, the installed Aion 2 client, and Npcap installed with the WinPcap API compatible option for passive local capture. The installer is per-user under <code>%LOCALAPPDATA%\Programs\Augur</code> and bundles the Python runtime for the capture helper, so no separate Python install is needed. A portable zip with the same files is also available.</p>
+      </details>
+      <details>
+        <summary>How do updates work?</summary>
+        <p>Update alerts are off by default. Open Settings from the meter hover panel (or press 8) and enable Update alerts. Augur then checks the signed release feed, shows a dismissible notice and release notes when a newer version is available, downloads the installer only when you click Download update, and installs it when you choose Install and restart. The minisign signature, signed version, size and SHA-256 are verified before install. Later hides that version until you run Check now.</p>
       </details>
       <details>
         <summary>Is capture passive?</summary>
@@ -177,7 +186,7 @@
       </details>
       <details>
         <summary>What data leaves my PC?</summary>
-        <p>None by design. Capture, settings and any future records stay local. There is no account, no analytics and no telemetry to send home.</p>
+        <p>None by design. Capture, settings and cached records stay local. There is no account, no analytics and no telemetry. The only network request the app can make is the update check feed, and only after you turn Update alerts on.</p>
       </details>
       <details>
         <summary>Where is the disclaimer?</summary>
@@ -195,7 +204,8 @@
     </div>
     <nav aria-label="Footer">
       <a href="https://github.com/graynb25/augur-releases">Releases repository</a>
-      <a href="https://github.com/graynb25/augur-releases/releases">Release channel</a>
+      <a href="https://github.com/graynb25/augur-releases/releases/tag/v0.3.0">Release notes v0.3.0</a>
+      <a href="https://github.com/graynb25/augur-releases/releases/download/v0.3.0/SHA256SUMS.txt">SHA-256 checksums</a>
       <a href="https://github.com/graynb25/augur-releases/blob/main/DISCLAIMER.md">Disclaimer</a>
     </nav>
   </div>
