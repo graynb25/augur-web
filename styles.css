@@ -1,4 +1,4 @@
-﻿/* Hallmark stamp: shape=instrument-site, theme=official-augur-brand-kit (BRAND.md v1: dark surface, bone ink, one teal signal in the mark), genre=atmospheric product page, signature=real HUD captures over a drawn cave backdrop, critique=hero must show headline, one sentence, primary action and the real HUD at 1280x800 */
+/* Hallmark stamp: shape=instrument-site, theme=official-augur-brand-kit (BRAND.md v1: dark surface, bone ink, one teal signal in the mark), genre=atmospheric product page, signature=real HUD captures over a drawn cave backdrop, critique=hero must show headline, one sentence, primary action and the real HUD at 1280x800 */
 /* waived: tracked-caps eyebrow labels (none used); remote fonts (brief forbids them, BRAND.md system fallbacks chosen deliberately); 738-word page, standard nav shape, hero lede length, stock second hero action and the equal feature grid are brief-mandated content, not decoration; no disabled controls exist on this static page */
 :root {
   --augur-surface: #141518;
@@ -355,6 +355,14 @@ a:hover {
 .screen-stage img {
   max-width: 100%;
   height: auto;
+}
+
+.screen-wide {
+  grid-column: 1 / -1;
+}
+
+.screen-wide .screen-stage img {
+  width: min(100%, 640px);
 }
 
 .screen figcaption {

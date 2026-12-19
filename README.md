@@ -19,3 +19,9 @@ directly to the installer, portable zip, SHA-256 checksums and release notes.
 Updates are checked in app only when the user enables Update alerts in
 Settings; the signed update manifest lives at
 https://github.com/graynb25/augur-releases/releases/latest/download/latest.json .
+
+HUD images in `assets/` are alpha-cropped captures from the v0.3.0 release
+build using synthetic fixture data only: `hud-idle.png`, `hud-combat.png`,
+`hud-alerts.png`, `hud-ended.png` and `hud-settings.png` (Settings window in
+the up-to-date state). Refresh them from a new release build when the HUD
+changes.
