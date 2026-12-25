@@ -13,11 +13,11 @@ paths, so it can be served from any static host.
 
 The `.nojekyll` file at the root prevents Jekyll processing.
 
-v0.3.6 is published on the release channel at
-https://github.com/graynb25/augur-releases/releases/tag/v0.3.6 . The page links
+v0.3.7 is published on the release channel at
+https://github.com/graynb25/augur-releases/releases/tag/v0.3.7 . The page links
 directly to the installer, portable zip, SHA-256 checksums and release notes.
 Updates are checked in app only when the user enables Update alerts in
 Settings; the signed update manifest lives at
 https://github.com/graynb25/augur-releases/releases/latest/download/latest.json .
 
-HUD images in `assets/` are alpha-cropped captures from the v0.3.6 release build (augur main 6dafd06) with synthetic fixture data only: `hud-idle.png` 348x149, `hud-combat.png` 500x382, `hud-alerts.png` 472x151, `hud-ended.png` 500x382, `hud-settings.png` 532x354. No live players or personal captures. Refresh them from a new release build when the HUD changes.
+HUD images in `assets/` are alpha-cropped captures from the v0.3.7 release build (`hud-idle.png` 356x157, `hud-settings.png` 520x314 from augur main d1885b0) with synthetic fixture data only; `hud-combat.png` 500x382, `hud-alerts.png` 472x151, `hud-ended.png` 500x382 are carried over unchanged from v0.3.6. No live players or personal captures. Refresh them from a new release build when the HUD changes.
