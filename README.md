@@ -13,8 +13,8 @@ paths, so it can be served from any static host.
 
 The `.nojekyll` file at the root prevents Jekyll processing.
 
-v0.4.0 is published on the release channel at
-https://github.com/graynb25/augur-releases/releases/tag/v0.4.0 . The page links
+v0.4.1 is published on the release channel at
+https://github.com/graynb25/augur-releases/releases/tag/v0.4.1 . The page links
 directly to the installer, portable zip, SHA-256 checksums and release notes.
 Updates are checked in app only when the user enables Update alerts in
 Settings; the signed update manifest lives at
